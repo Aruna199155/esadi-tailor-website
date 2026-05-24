@@ -1,0 +1,1494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | ESADI TAILOR - MIRIGAMA</title>
+  <meta name="description" content="About Esadi Tailor Mirigama ladies tailor shop.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="box"><div class="breadcrumb">Home / About</div><h1>Stitching confidence for women since 2012.</h1><p class="lead">ESADI TAILOR - MIRIGAMA started on 16 October 2012 with a simple goal: to make women feel comfortable, confident and beautiful in clothes made specially for them.</p></div></div></section>
+<section class="section"><div class="container grid-2"><div class="card reveal"><span class="kicker">Our Story</span><h2 style="margin-top:14px">A ladies tailor shop built on trust.</h2><p>Located on Pasyala Road, Mirigama, our shop focuses on ladies tailoring, custom stitching, bridal outfits and special outfit preparation. Every customer has different body shape, taste and comfort needs. That is why we listen carefully, take measurements properly and finish each outfit with attention.</p><p>Whether it is a bridal saree jacket, bridal frock, party dress, photo shoot dress or lehenga, our aim is to provide a friendly and respectful tailoring experience for women.</p><div class="badge-row"><span class="badge">Ladies Tailoring</span><span class="badge">Custom Fit</span><span class="badge">Modern Designs</span><span class="badge">Friendly Service</span></div></div><div class="hero-card reveal"><div class="tailor-art"><div class="tape"></div><div class="needle"></div><div class="dress"></div><div class="float-card one"><b>Custom Measurements</b><span>Designed for your shape</span></div><div class="float-card two"><b>Book by WhatsApp</b><span>Send your design idea and reserve your time easily.</span></div></div></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div><span class="kicker">Why Choose Us</span><h2>Details that make the difference.</h2></div></div><div class="grid-3"><div class="card reveal"><h3>Careful Measurements</h3><p>We focus on shoulder, bust, waist, hip and length details to improve fitting and comfort.</p></div><div class="card reveal"><h3>Design Guidance</h3><p>Customers can share a design photo and get practical advice based on fabric and body shape.</p></div><div class="card reveal"><h3>Clean Finishing</h3><p>Neat seams, lining, hooks, zipper work and final checking help the outfit look complete.</p></div></div></div></section>
+</main>
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academy | ESADI TAILOR ACADEMY - MIRIGAMA</title>
+  <meta name="description" content="Tailoring academy in Mirigama for ladies tailoring and bridal wear training.">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="active" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">ESADI Tailor Academy • Mirigama</span>
+        <h1>Learn tailoring skills and start your own creative journey.</h1>
+        <p class="lead">ESADI Tailor Academy helps beginners and fashion-loving ladies learn practical tailoring, measurements, cutting, stitching and bridal outfit finishing step by step.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="academy-admissions.html">Apply for Admission</a>
+          <a class="btn btn-outline" href="academy-courses.html">View Courses</a>
+        </div>
+        <div class="academy-strip" style="margin-top:30px">
+          <div class="stat"><b>Basic</b><span>Beginner classes</span></div>
+          <div class="stat"><b>Bridal</b><span>Special designs</span></div>
+          <div class="stat"><b>Hands-on</b><span>Practical training</span></div>
+          <div class="stat"><b>Mirigama</b><span>Local academy</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="tailor-illustration">
+          <div class="measure-tape"></div><div class="needle"></div><div class="dress"></div>
+          <div class="float-card one"><b>Learn by Practice</b><span>Cutting, stitching and finishing</span></div>
+          <div class="float-card two"><b>WhatsApp Admission</b><span>Students can apply easily through WhatsApp.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="kicker">Academy Programs</span><h2>Courses for tailoring learners.</h2></div>
+        <p>Designed for beginners and learners who want to improve ladies tailoring and bridal design skills.</p>
+      </div>
+      <div class="course-grid">
+        <article class="card course-card reveal"><h3>Basic Ladies Tailoring Course</h3><p>Learn measurement taking, basic cutting, machine handling and simple ladies outfits.</p><ul><li>Machine basics</li><li>Body measurements</li><li>Basic pattern cutting</li><li>Simple dress stitching</li></ul></article>
+        <article class="card course-card reveal"><h3>Bridal Saree Jacket Course</h3><p>Focused training for bridal saree jacket fitting, lining and finishing.</p><ul><li>Blouse pattern</li><li>Fitting correction</li><li>Lining and hooks</li><li>Bridal finishing</li></ul></article>
+        <article class="card course-card reveal"><h3>Party Dress & Frock Course</h3><p>Learn stylish dresses for parties, photo shoots and special occasions.</p><ul><li>Frock styles</li><li>Neck and sleeve designs</li><li>Gathering and flare</li><li>Final finishing</li></ul></article>
+        <article class="card course-card reveal"><h3>Lehenga & Bridal Wear Course</h3><p>Advanced training for lehengas, bridal looks and event outfits.</p><ul><li>Skirt cutting</li><li>Top fitting</li><li>Decorative details</li><li>Premium finishing</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container banner reveal">
+      <div>
+        <h2>Ready to join ESADI Tailor Academy?</h2>
+        <p>Send your details through WhatsApp and ask about the next available batch.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end">
+        <a class="btn btn-primary" href="academy-admissions.html">Apply Now</a>
+        <a class="btn btn-outline" data-whatsapp href="#" data-message="Hello ESADI TAILOR ACADEMY - MIRIGAMA, I want to know about tailoring classes.">Ask on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academy Admission | ESADI TAILOR ACADEMY - MIRIGAMA</title>
+  <meta name="description" content="Apply for tailoring classes through WhatsApp.">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="active" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container"><div class="box">
+      <div class="breadcrumb">Academy / Admission</div>
+      <h1>Apply for tailoring classes.</h1>
+      <p class="lead">Fill the form below. Your admission request will open as a WhatsApp message to ESADI Tailor Academy.</p>
+    </div></div>
+  </section>
+
+  <section class="section">
+    <div class="container booking-wrap">
+      <aside class="card reveal">
+        <span class="kicker">Student Information</span>
+        <h2 style="margin-top:14px">Who can join?</h2>
+        <p>Learners who want to start from basic tailoring, improve stitching skills or learn bridal and special outfit finishing can apply.</p>
+        <div class="contact-list">
+          <div class="contact-item"><span class="contact-icon">📍</span><div><b>Academy Location</b><p>Pasyala Road, Mirigama</p></div></div>
+          <div class="contact-item"><span class="contact-icon">💬</span><div><b>WhatsApp</b><p><a data-whatsapp href="#">077 600 1972</a></p></div></div>
+          <div class="contact-item"><span class="contact-icon">✂</span><div><b>Training Type</b><p>Practical tailoring classes with design guidance.</p></div></div>
+        </div>
+      </aside>
+
+      <form class="form reveal" id="academyForm">
+        <div class="two-cols">
+          <div class="field">
+            <label for="name">Student Name</label>
+            <input id="name" name="name" placeholder="Enter your name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" placeholder="07X XXX XXXX" required>
+          </div>
+        </div>
+        <div class="two-cols">
+          <div class="field">
+            <label for="course">Course Interest</label>
+            <select id="course" name="course" required>
+              <option value="">Select course</option>
+              <option>Basic Ladies Tailoring</option>
+              <option>Bridal Saree Jacket</option>
+              <option>Party Dress & Frock</option>
+              <option>Photo Shoot Dresses</option>
+              <option>Bridal Wear</option>
+              <option>Lehengas</option>
+              <option>Full Tailoring Course</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="level">Experience Level</label>
+            <select id="level" name="level">
+              <option>Beginner</option>
+              <option>Some experience</option>
+              <option>Already stitching</option>
+              <option>Need advanced training</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="batch">Preferred Batch</label>
+          <select id="batch" name="batch">
+            <option>Weekday batch</option>
+            <option>Weekend batch</option>
+            <option>Morning class</option>
+            <option>Evening class</option>
+            <option>Any available batch</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us what you want to learn..."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Academy Application on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academy Courses | ESADI TAILOR ACADEMY - MIRIGAMA</title>
+  <meta name="description" content="Tailoring class modules and academy course details.">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="active" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container"><div class="box">
+      <div class="breadcrumb">Academy / Courses</div>
+      <h1>Tailoring course modules.</h1>
+      <p class="lead">A structured practical learning path from basic machine handling to bridal saree jackets, party dresses and lehengas.</p>
+    </div></div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div class="card reveal">
+        <span class="kicker">Basic Course</span>
+        <h2 style="margin-top:14px">Foundation tailoring skills.</h2>
+        <div class="module-list">
+          <div class="module"><b>1</b><div><h3>Machine Handling</h3><p>Threading, straight stitching, control and safe machine use.</p></div></div>
+          <div class="module"><b>2</b><div><h3>Measurements</h3><p>Shoulder, bust, waist, hip, armhole, sleeve and length measuring.</p></div></div>
+          <div class="module"><b>3</b><div><h3>Basic Cutting</h3><p>Pattern basics and fabric cutting for simple ladies outfits.</p></div></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <span class="kicker">Advanced Course</span>
+        <h2 style="margin-top:14px">Bridal and special wear skills.</h2>
+        <div class="module-list">
+          <div class="module"><b>1</b><div><h3>Bridal Saree Jacket</h3><p>Pattern, fitting correction, lining, hooks and bridal finish.</p></div></div>
+          <div class="module"><b>2</b><div><h3>Party Dresses</h3><p>Frock designs, sleeves, necklines, flare and shape control.</p></div></div>
+          <div class="module"><b>3</b><div><h3>Lehengas</h3><p>Skirt cutting, top fitting and special occasion finishing.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container banner reveal">
+      <div><h2>Choose a course according to your level.</h2><p>Beginners can start with foundation classes. Learners with experience can ask about bridal and advanced training.</p></div>
+      <a class="btn btn-primary" href="academy-admissions.html">Apply for Classes</a>
+    </div>
+  </section>
+</main>
+
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking | ESADI TAILOR - MIRIGAMA</title>
+  <meta name="description" content="Book a ladies tailoring appointment through WhatsApp.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="" href="academy.html">Academy</a>
+      <a class="active" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="box"><div class="breadcrumb">Home / Booking</div><h1>Book your tailoring appointment.</h1><p class="lead">Fill this simple form. After submitting, your booking message will open in WhatsApp to send directly to ESADI TAILOR - MIRIGAMA.</p></div></div></section>
+<section class="section"><div class="container booking-wrap">
+<aside class="card reveal"><span class="kicker">Booking Help</span><h2 style="margin-top:14px">What can you book?</h2><p>Customers can reserve a time for measurements, design discussion, bridal outfit discussions, custom dress stitching or collection updates.</p><div class="contact-list"><div class="contact-item"><span class="contact-icon">📍</span><div><b>Shop Address</b><p>Pasyala Road, Mirigama</p></div></div><div class="contact-item"><span class="contact-icon">💬</span><div><b>WhatsApp</b><p><a data-whatsapp href="#">077 600 1972</a></p></div></div><div class="contact-item"><span class="contact-icon">🕒</span><div><b>Best Practice</b><p>Book before visiting, especially for special occasion outfits.</p></div></div></div><p class="notice">Note: This is a static website form. It sends booking details through WhatsApp, so no customer data is stored on the website.</p></aside>
+<form class="form reveal" id="bookingForm">
+<div class="two-cols"><div class="field"><label for="name">Customer Name</label><input id="name" name="name" placeholder="Enter your name" required></div><div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" placeholder="07X XXX XXXX" required></div></div>
+<div class="two-cols"><div class="field"><label for="service">Service Type</label><select id="service" name="service" required>
+              <option value="">Select service</option>
+              <option>Bridal Saree Jacket</option>
+              <option>Bridal Frock</option>
+              <option>Party Dresses</option>
+              <option>Photo Shoot Dresses</option>
+              <option>Bridal Wear</option>
+              <option>Lehengas</option>
+              <option>Other ladies tailoring</option>
+            </select></div><div class="field"><label for="fabric">Fabric Ready?</label><select id="fabric" name="fabric"><option>Yes, I have fabric</option><option>No, need guidance</option><option>I will bring sample outfit</option><option>Not sure yet</option></select></div></div>
+<div class="two-cols"><div class="field"><label for="date">Preferred Date</label><input id="date" name="date" type="date" required></div><div class="field"><label for="time">Preferred Time</label><input id="time" name="time" type="time" required></div></div>
+<div class="field"><label>Special Requirements</label><div class="checks"><label class="check"><input type="checkbox" name="special[]" value="Urgent stitching"> Urgent stitching</label><label class="check"><input type="checkbox" name="special[]" value="Lining required"> Lining required</label><label class="check"><input type="checkbox" name="special[]" value="Design photo available"> Design photo available</label><label class="check"><input type="checkbox" name="special[]" value="Bridal fitting"> Bridal fitting</label></div></div>
+<div class="field"><label for="message">Design Idea / Message</label><textarea id="message" name="message" placeholder="Example: I need a saree jacket with simple neck design and comfortable fitting..."></textarea></div>
+<button class="btn btn-primary" type="submit">Send Booking on WhatsApp</button> <a class="btn btn-outline" data-login href="#">Customer Login</a>
+</form></div></section>
+</main>
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | ESADI TAILOR - MIRIGAMA</title>
+  <meta name="description" content="Contact Esadi Tailor Mirigama by WhatsApp or visit Pasyala Road.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="box"><div class="breadcrumb">Home / Contact</div><h1>Contact ESADI TAILOR - MIRIGAMA.</h1><p class="lead">Need bridal stitching, party dress or a design discussion? Contact us on WhatsApp or visit our ladies tailor shop at Pasyala Road, Mirigama.</p></div></div></section>
+<section class="section"><div class="container grid-2"><div class="card reveal"><span class="kicker">Get in Touch</span><h2 style="margin-top:14px">We are ready to help.</h2><div class="contact-list"><div class="contact-item"><span class="contact-icon">💬</span><div><b>WhatsApp</b><p><a data-whatsapp href="#" data-message="Hello ESADI TAILOR - MIRIGAMA, I want to contact you.">077 600 1972</a></p></div></div><div class="contact-item"><span class="contact-icon">📍</span><div><b>Address</b><p>Pasyala Road, Mirigama</p></div></div><div class="contact-item"><span class="contact-icon">📘</span><div><b>Facebook</b><p><a data-facebook href="#" target="_blank">Open Facebook Page</a></p></div></div><div class="contact-item"><span class="contact-icon">🔐</span><div><b>Customer Portal</b><p><a data-login href="#">Open Customer Login</a></p></div></div></div><div class="hero-actions"><a class="btn btn-primary" data-whatsapp href="#" data-message="Hello ESADI TAILOR - MIRIGAMA, I want to make an appointment.">WhatsApp Now</a><a class="btn btn-outline" href="booking.html">Booking Form</a></div></div><div class="map-box reveal"><div><span class="kicker">Location</span><h2 style="margin-top:14px">Pasyala Road, Mirigama</h2><p class="lead">Add your exact Google Maps embed here later. For now, this clean map placeholder keeps the website professional.</p><a class="btn btn-soft" href="https://www.google.com/maps/search/Pasyala+Road+Mirigama" target="_blank">Open in Google Maps</a></div></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div><span class="kicker">FAQ</span><h2>Common questions.</h2></div></div><div class="faq"><details open><summary>Can I send a design photo before visiting?</summary><p>Yes. Use WhatsApp to send your design photo and explain your fabric and fitting preference.</p></details><details><summary>Do I need to bring fabric?</summary><p>If you already have fabric, bring it with lining or accessories. If not, you can ask for guidance.</p></details><details><summary>Can I book for bridal outfits?</summary><p>Yes. You can book for size changes, sleeve changes, length adjustments, repairs and restyling.</p></details></div></div></section>
+</main>
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | ESADI TAILOR - MIRIGAMA</title>
+  <meta name="description" content="Gallery for ladies tailoring designs and styles.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="active" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="box"><div class="breadcrumb">Home / Gallery</div><h1>Design inspiration for your next outfit.</h1><p class="lead">This gallery uses elegant sample design cards. Replace these with real shop photos later to make the website even stronger.</p></div></div></section>
+<section class="section"><div class="container"><div class="gallery-grid">
+        <div class="gallery-item tall reveal"><span>Bridal Saree Jacket</span></div>
+        <div class="gallery-item reveal"><span>Bridal Frock</span></div>
+        <div class="gallery-item tall reveal"><span>Party Dresses</span></div>
+        <div class="gallery-item reveal"><span>Photo Shoot Dresses</span></div>
+        <div class="gallery-item reveal"><span>Bridal Wear</span></div>
+        <div class="gallery-item tall reveal"><span>Lehengas</span></div>
+        <div class="gallery-item reveal"><span>Special Occasion Wear</span></div>
+        <div class="gallery-item tall reveal"><span>Elegant Ladies Dress</span></div>
+      </div>
+    </div>
+  </section>
+<section class="section"><div class="container banner reveal"><div><h2>Want this website with your real photos?</h2><p>Put your shop photos into assets/images and update gallery items anytime.</p></div><a class="btn btn-primary" href="booking.html">Book a Design</a></div></section>
+</main>
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESADI TAILOR - MIRIGAMA | Ladies Tailor Shop</title>
+  <meta name="description" content="Elegant ladies tailoring, custom stitching and booking in Mirigama.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero"><div class="container hero-grid">
+  <div>
+    <span class="kicker">✂ Ladies Tailoring • Mirigama</span>
+    <h1>Beautiful outfits stitched with care, comfort and confidence.</h1>
+    <p class="lead">Welcome to <b>ESADI TAILOR - MIRIGAMA</b>, a ladies tailor shop on Pasyala Road, Mirigama. Since 16 October 2012, we create custom-fitted women’s clothing for everyday elegance, special days and meaningful moments.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="booking.html">Book an Appointment</a><a class="btn btn-outline" data-whatsapp href="#" data-message="Hello ESADI TAILOR - MIRIGAMA, I want to ask about stitching.">Chat on WhatsApp</a></div>
+    <div class="stats"><div class="stat"><b>2012</b><span>Started with passion</span></div><div class="stat"><b>12+</b><span>Years of experience</span></div><div class="stat"><b>100%</b><span>Custom fitting care</span></div></div>
+  </div>
+  <div class="hero-card"><div class="tailor-art"><div class="tape"></div><div class="needle"></div><div class="dress"></div><div class="float-card one"><b>Custom Measurements</b><span>Designed for your shape</span></div><div class="float-card two"><b>Book by WhatsApp</b><span>Send your design idea and reserve your time easily.</span></div></div></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><div><span class="kicker">Our Services</span><h2>Tailoring made for women’s style.</h2></div><p>From saree jackets to frocks, party dresses and bridal outfits, every stitch is handled with attention to finishing and fit.</p></div>
+  <div class="grid-3">
+    <article class="card service-card reveal"><div class="icon">👗</div><h3>Dresses & Frocks</h3><p>Elegant ladies dresses, casual frocks and occasion wear stitched to your body measurements.</p></article>
+    <article class="card service-card reveal"><div class="icon">🌸</div><h3>Saree Jackets</h3><p>Classic and modern saree blouse designs with neat fitting, lining, hooks and finishing.</p></article>
+    <article class="card service-card reveal"><div class="icon">👰</div><h3>Bridal Wear</h3><p>Beautiful bridal outfits, bridal saree jackets, party dresses and photo shoot dresses with elegant finishing.</p></article>
+  </div>
+</div></section>
+
+<section class="section"><div class="container banner reveal"><div><h2>Have a design idea in your mind?</h2><p>Send a photo or explain your style through WhatsApp. We will guide you with fabric, measurements and appointment time.</p></div><div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end"><a class="btn btn-primary" href="booking.html">Start Booking</a><a class="btn btn-outline" data-whatsapp href="#" data-message="Hello ESADI TAILOR - MIRIGAMA, I have a design idea for stitching.">Send Design Idea</a></div></div></section>
+
+<section class="section"><div class="container grid-2">
+  <div><span class="kicker">Simple Process</span><h2 style="margin-top:14px">Easy booking for busy ladies.</h2><p class="lead">A smooth appointment flow helps customers book a time and explain what they need before visiting.</p></div>
+  <div class="grid-2 process"><div class="card step reveal"><h3>Choose service</h3><p>Select stitching, bridal wear or custom design.</p></div><div class="card step reveal"><h3>Send details</h3><p>Share date, time, design idea and fabric status.</p></div><div class="card step reveal"><h3>Visit shop</h3><p>Come for measurements at Pasyala Road, Mirigama.</p></div><div class="card step reveal"><h3>Collect outfit</h3><p>Receive your finished outfit with a clean final fit.</p></div></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><div><span class="kicker">Gallery Preview</span><h2>Soft, elegant and modern looks.</h2></div><a class="btn btn-soft" href="gallery.html">View Gallery</a></div>
+  <div class="gallery-grid">
+        <div class="gallery-item tall"><span>Bridal Saree Jacket</span></div>
+        <div class="gallery-item"><span>Bridal Frock</span></div>
+        <div class="gallery-item tall"><span>Bridal Wear</span></div>
+        <div class="gallery-item"><span>Party Dresses</span></div>
+        <div class="gallery-item"><span>Photo Shoot Dresses</span></div>
+        <div class="gallery-item tall"><span>Lehengas</span></div>
+      </div>
+    </div>
+  </section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><div><span class="kicker">Customer Love</span><h2>Made with trust and care.</h2></div></div>
+  <div class="testimonials"><div class="card reveal"><div class="stars">★★★★★</div><p class="quote">“Very neat stitching and friendly service. The fitting was exactly what I wanted.”</p><b>- Happy Customer</b></div><div class="card reveal"><div class="stars">★★★★★</div><p class="quote">“Good finishing for saree jackets and easy to explain design ideas.”</p><b>- Mirigama Customer</b></div><div class="card reveal"><div class="stars">★★★★★</div><p class="quote">“Best place for ladies tailoring and bridal outfits around Mirigama.”</p><b>- Regular Customer</b></div></div>
+</div></section>
+
+  <section class="section">
+    <div class="container banner reveal">
+      <div>
+        <h2>ESADI Tailor Academy is now available.</h2>
+        <p>Learn ladies tailoring, bridal saree jackets, party dresses and lehengas with practical guidance in Mirigama.</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end">
+        <a class="btn btn-primary" href="academy.html">View Academy</a>
+        <a class="btn btn-outline" href="academy-admissions.html">Apply for Classes</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body></html>
+ESADI TAILOR - MIRIGAMA Website
+================================
+
+This is a modern multi-page static website made with HTML, CSS and JavaScript.
+
+Pages:
+- index.html
+- about.html
+- services.html
+- gallery.html
+- booking.html
+- contact.html
+
+How to open:
+1. Extract the ZIP file.
+2. Open index.html in your browser.
+
+How booking works:
+- The booking form does not need a backend.
+- When the customer submits the form, WhatsApp opens with the booking message.
+- WhatsApp number is linked to: 077 600 1972
+
+How to edit WhatsApp / Facebook / login link:
+Open this file:
+assets/js/main.js
+
+Change these values:
+whatsapp: "94776001972"
+facebook: "https://www.facebook.com/share/1CpkiTvVPU/?mibextid=wwXIfr"
+loginUrl: "https://Aruna1991.pythonanywhere.com"
+
+Important:
+- I used a placeholder Facebook link because the exact Facebook page URL was not provided.
+- Replace it in assets/js/main.js after you get the exact Facebook page link.
+
+Suggested hosting:
+- GitHub Pages
+- Netlify
+- Vercel
+- Any normal web hosting File Manager
+
+
+Latest Update:
+- Removed Bridal Wear and Bridal Wear labels.
+- Changed Bridal Frock to Bridal Frock.
+- Added Bridal Saree Jacket, Party Dresses, Photo Shoot Dresses, Bridal Wear and Lehengas.
+
+
+Update: Facebook Videos + Academy Pages
+=======================================
+New pages added:
+- videos.html
+- academy.html
+- academy-courses.html
+- academy-admissions.html
+
+Facebook video links added:
+https://www.facebook.com/share/r/1CdHik5HQ1/
+https://www.facebook.com/share/r/1EdoNhR3rw/
+https://www.facebook.com/share/r/14YQFHFq29S/
+https://www.facebook.com/share/r/1DtrSLZoo3/
+https://m.facebook.com/story.php?story_fbid=pfbid034Hgps7W4cGmJ1U9211Ji2jKzuK3LoERBCbCST9TQqMTS7JPemPUsM2jzT81BPeLPl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f
+https://www.facebook.com/share/r/1FHbbZ3tEo/
+https://www.facebook.com/share/r/18vL2rCL1j/
+https://www.facebook.com/share/r/17G8AT7Mx5/
+https://www.facebook.com/share/r/1D2Wngtk9f/
+https://m.facebook.com/story.php?story_fbid=pfbid02LDw71WitqAZHEZVtw3KLLpmJD9w5fGFWqJvU1EEBNU2fdv5N8Fe89mui5fNyiMaAl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f
+https://www.facebook.com/share/r/18srgjBiPv/
+https://www.facebook.com/share/v/1SpWfjTAQV/
+https://www.facebook.com/share/v/18ENhouTYq/
+https://www.facebook.com/share/r/1RL8P1fRQR/
+
+Note:
+- One duplicate Facebook link from the provided list was included only once.
+- Video cards open videos on Facebook in a new tab.
+- Academy admission form sends details to WhatsApp 077 600 1972.
+
+
+Final Video Update:
+- Total unique Facebook videos added: 21
+- Latest additional videos from the second list have been included.
+- Duplicate links were automatically removed.
+
+All video links:
+https://www.facebook.com/share/r/1CdHik5HQ1/
+https://www.facebook.com/share/r/1EdoNhR3rw/
+https://www.facebook.com/share/r/14YQFHFq29S/
+https://www.facebook.com/share/r/1DtrSLZoo3/
+https://m.facebook.com/story.php?story_fbid=pfbid034Hgps7W4cGmJ1U9211Ji2jKzuK3LoERBCbCST9TQqMTS7JPemPUsM2jzT81BPeLPl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f
+https://www.facebook.com/share/r/1FHbbZ3tEo/
+https://www.facebook.com/share/r/18vL2rCL1j/
+https://www.facebook.com/share/r/17G8AT7Mx5/
+https://www.facebook.com/share/r/1D2Wngtk9f/
+https://m.facebook.com/story.php?story_fbid=pfbid02LDw71WitqAZHEZVtw3KLLpmJD9w5fGFWqJvU1EEBNU2fdv5N8Fe89mui5fNyiMaAl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f
+https://www.facebook.com/share/r/18srgjBiPv/
+https://www.facebook.com/share/v/1SpWfjTAQV/
+https://www.facebook.com/share/v/18ENhouTYq/
+https://www.facebook.com/share/r/1RL8P1fRQR/
+https://www.facebook.com/share/r/1XyA5hWhgU/
+https://www.facebook.com/share/r/1BFGzfXF7h/
+https://www.facebook.com/share/r/1BZPnH7SSy/
+https://www.facebook.com/share/r/1GDiYopc6z/
+https://www.facebook.com/share/r/18ygh8p97h/
+https://www.facebook.com/share/v/1BabCe5fqn/
+https://www.facebook.com/share/r/1ChD4JxPNB/
+
+
+Latest Video Update:
+- Added the newest Facebook video links.
+- Duplicate link 1ChD4JxPNB was already included, so it was kept only once.
+- Total unique Facebook videos now: 29
+
+Full unique video list:
+https://www.facebook.com/share/r/1CdHik5HQ1/
+https://www.facebook.com/share/r/1EdoNhR3rw/
+https://www.facebook.com/share/r/14YQFHFq29S/
+https://www.facebook.com/share/r/1DtrSLZoo3/
+https://m.facebook.com/story.php?story_fbid=pfbid034Hgps7W4cGmJ1U9211Ji2jKzuK3LoERBCbCST9TQqMTS7JPemPUsM2jzT81BPeLPl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f
+https://www.facebook.com/share/r/1FHbbZ3tEo/
+https://www.facebook.com/share/r/18vL2rCL1j/
+https://www.facebook.com/share/r/17G8AT7Mx5/
+https://www.facebook.com/share/r/1D2Wngtk9f/
+https://m.facebook.com/story.php?story_fbid=pfbid02LDw71WitqAZHEZVtw3KLLpmJD9w5fGFWqJvU1EEBNU2fdv5N8Fe89mui5fNyiMaAl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f
+https://www.facebook.com/share/r/18srgjBiPv/
+https://www.facebook.com/share/v/1SpWfjTAQV/
+https://www.facebook.com/share/v/18ENhouTYq/
+https://www.facebook.com/share/r/1RL8P1fRQR/
+https://www.facebook.com/share/r/1XyA5hWhgU/
+https://www.facebook.com/share/r/1BFGzfXF7h/
+https://www.facebook.com/share/r/1BZPnH7SSy/
+https://www.facebook.com/share/r/1GDiYopc6z/
+https://www.facebook.com/share/r/18ygh8p97h/
+https://www.facebook.com/share/v/1BabCe5fqn/
+https://www.facebook.com/share/r/1ChD4JxPNB/
+https://www.facebook.com/share/r/1RNDaz2Xet/
+https://www.facebook.com/share/r/18jTdthPFB/
+https://www.facebook.com/share/v/18zGeZsAqa/
+https://www.facebook.com/share/r/1CVrNvbkyQ/
+https://www.facebook.com/share/r/1Dv67b7z5B/
+https://www.facebook.com/share/r/18kpZCE9XJ/
+https://www.facebook.com/share/r/18YZ3ydBkH/
+https://www.facebook.com/share/r/1AKd4n79rj/
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | ESADI TAILOR - MIRIGAMA</title>
+  <meta name="description" content="Ladies tailoring services and stitching options in Mirigama.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="active" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="" href="videos.html">Videos</a>
+      <a class="" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="container"><div class="box"><div class="breadcrumb">Home / Services</div><h1>Services for ladies clothing, bridal wear and special dresses.</h1><p class="lead">Choose your service and book an appointment through WhatsApp. Final price depends on design complexity, fabric and finishing details.</p></div></div></section>
+<section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <article class="card service-card reveal"><div class="icon">🌺</div><h3>Bridal Saree Jacket</h3><p>Elegant bridal saree jacket stitching with neat fitting, lining, hooks and beautiful finishing for your special day.</p></article>
+        <article class="card service-card reveal"><div class="icon">👗</div><h3>Bridal Frock</h3><p>Custom bridal frocks designed for comfort, beauty and a graceful bridal look.</p></article>
+        <article class="card service-card reveal"><div class="icon">✨</div><h3>Party Dresses</h3><p>Stylish party dresses for birthdays, engagements, family functions and special celebrations.</p></article>
+        <article class="card service-card reveal"><div class="icon">📸</div><h3>Photo Shoot Dresses</h3><p>Elegant photo shoot outfits made to look beautiful in camera with stylish design details.</p></article>
+        <article class="card service-card reveal"><div class="icon">👰</div><h3>Bridal Wear</h3><p>Beautiful bridal outfit stitching with careful measurements and premium finishing.</p></article>
+        <article class="card service-card reveal"><div class="icon">💫</div><h3>Lehengas</h3><p>Modern and traditional lehenga stitching for weddings, receptions and special occasions.</p></article>
+      </div>
+    </div>
+  </section>
+<section class="section"><div class="container grid-2"><div class="card reveal"><span class="kicker">Service Guide</span><h2 style="margin-top:14px">Common stitching requests.</h2><div class="table-like">
+          <div class="price-row"><span>Bridal Saree Jacket</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Bridal Frock</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Party Dresses</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Photo Shoot Dresses</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Bridal Wear</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Lehengas</span><b>Book for estimate</b></div>
+        </div>
+          <div class="price-row"><span>Bridal frock stitching</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Party dresses</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Photo shoot dresses</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Bridal wear</span><b>Book for estimate</b></div>
+          <div class="price-row"><span>Lehengas</span><b>Book for estimate</b></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <span class="kicker">Before You Visit</span><h2 style="margin-top:14px">Bring these if possible.</h2><p>To make the stitching process smoother, customers can bring the fabric, lining, design photo, sample outfit if available, fabric, lining and any special accessories like lace, beads, hooks or buttons.</p><a class="btn btn-primary" href="booking.html">Book Appointment</a></div></div></section>
+</main>
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videos | ESADI TAILOR - MIRIGAMA</title>
+  <meta name="description" content="Facebook video gallery for ESADI TAILOR - MIRIGAMA.">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Since 2012 • Ladies Tailoring & Tailoring Academy in Mirigama</span>
+    <span><a data-whatsapp href="#">WhatsApp: 077 600 1972</a> • Pasyala Road, Mirigama</span>
+  </div>
+</div>
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo" aria-label="Esadi Tailor Home">
+      <span class="logo-mark">E</span>
+      <span>ESADI TAILOR - MIRIGAMA<small>Elegant ladies tailoring & tailoring academy</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="about.html">About</a>
+      <a class="" href="services.html">Services</a>
+      <a class="" href="gallery.html">Gallery</a>
+      <a class="active" href="videos.html">Videos</a>
+      <a class="" href="academy.html">Academy</a>
+      <a class="" href="booking.html">Booking</a>
+      <a class="" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-soft" data-login href="#">Customer Login</a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container"><div class="box">
+      <div class="breadcrumb">Home / Videos</div>
+      <h1>Facebook video gallery.</h1>
+      <p class="lead">Watch 29 ESADI TAILOR - MIRIGAMA video highlights, bridal work, ladies tailoring designs and customer outfit inspiration directly on Facebook.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" data-facebook href="#" target="_blank">Open Facebook Page</a>
+        <a class="btn btn-outline" href="booking.html">Book a Design</a>
+      </div>
+    </div></div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="kicker">Video Collection</span><h2>Latest tailoring work and design ideas.</h2></div>
+        <p>These cards open the original Facebook reels/videos in a new tab. This keeps the website light and fast.</p>
+      </div>
+      <div class="video-grid">
+        
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Bridal Work Video</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1CdHik5HQ1/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Saree Jacket Design</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1EdoNhR3rw/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Party Dress Work</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/14YQFHFq29S/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Photo Shoot Dress</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1DtrSLZoo3/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Customer Design Story</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://m.facebook.com/story.php?story_fbid=pfbid034Hgps7W4cGmJ1U9211Ji2jKzuK3LoERBCbCST9TQqMTS7JPemPUsM2jzT81BPeLPl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Bridal Finishing</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1FHbbZ3tEo/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Ladies Dress Work</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/18vL2rCL1j/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Lehenga Style</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/17G8AT7Mx5/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Special Occasion Dress</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1D2Wngtk9f/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Tailoring Highlight</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://m.facebook.com/story.php?story_fbid=pfbid02LDw71WitqAZHEZVtw3KLLpmJD9w5fGFWqJvU1EEBNU2fdv5N8Fe89mui5fNyiMaAl&id=100006851356576&sfnsn=wa&mibextid=RUbZ1f" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Design Inspiration</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/18srgjBiPv/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Frock Design</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/v/1SpWfjTAQV/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Bridal Wear Video</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/v/18ENhouTYq/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Academy / Tailoring Video</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1RL8P1fRQR/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Bridal Outfit Highlight</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1XyA5hWhgU/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Party Wear Inspiration</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1BFGzfXF7h/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Photo Shoot Outfit</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1BZPnH7SSy/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Lehenga Design Video</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1GDiYopc6z/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Ladies Tailoring Reel</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/18ygh8p97h/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>ESADI Tailor Showcase</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/v/1BabCe5fqn/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Academy Skill Video</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1ChD4JxPNB/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Bridal Saree Jacket Reel</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1RNDaz2Xet/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Elegant Frock Highlight</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/18jTdthPFB/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>ESADI Design Video</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/v/18zGeZsAqa/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Bridal Wear Showcase</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1CVrNvbkyQ/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Party Dress Inspiration</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1Dv67b7z5B/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Photo Shoot Fashion</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/18kpZCE9XJ/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Lehenga Work Highlight</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/18YZ3ydBkH/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+        <article class="card video-card reveal">
+          <div class="video-thumb"><span class="play-btn">▶</span></div>
+          <h3>Ladies Tailoring Highlight</h3>
+          <p>Watch this ESADI TAILOR Facebook video for design inspiration, bridal work or tailoring highlights.</p>
+          <a class="btn btn-primary" href="https://www.facebook.com/share/r/1AKd4n79rj/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">☘</a>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <span class="logo-mark">E</span>
+          <span>ESADI TAILOR - MIRIGAMA<small style="color:#f4d8d2">Ladies tailoring & academy</small></span>
+        </div>
+        <p>Beautiful stitching, bridal wear, party dresses and tailoring education for women who love creative fashion work.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Tailoring Services</a></li>
+          <li><a href="videos.html">Facebook Videos</a></li>
+          <li><a href="academy.html">Academy</a></li>
+          <li><a href="academy-admissions.html">Academy Admission</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Popular Services</h3>
+        <ul>
+          <li>Bridal Saree Jacket</li>
+          <li>Bridal Frock</li>
+          <li>Party Dresses</li>
+          <li>Lehengas</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pasyala Road, Mirigama<br>WhatsApp: <a data-whatsapp href="#">077 600 1972</a></p>
+        <p><a data-facebook href="#" target="_blank">Facebook Page</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span data-year></span> ESADI TAILOR - MIRIGAMA. All rights reserved.</span>
+      <span>Designed for tailoring, bridal wear and academy admissions.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+</body></html>
